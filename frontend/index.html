@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventário de IPs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Inventário de IPs</h1>
+
+    <div class="tabs">
+        <button class="tab-button active" data-tab="formulario">Formulário</button>
+        <button class="tab-button" data-tab="inventario">Inventário</button>
+    </div>
+
+    <div id="formulario" class="tab-content active">
+        <h2>Cadastro de Equipamento</h2>
+        <form id="ipForm">
+            <label for="ip">IP:</label>
+            <input type="text" id="ip" name="ip" required>
+
+            <label for="equipamento">Equipamento:</label>
+            <input type="text" id="equipamento" name="equipamento" required>
+
+            <label for="modelo">Modelo:</label>
+            <input type="text" id="modelo" name="modelo" required>
+
+            <label for="localizacao">Localização:</label>
+            <input type="text" id="localizacao" name="localizacao" required>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+
+    <div id="inventario" class="tab-content">
+        <h2>Itens Cadastrados</h2>
+        <input type="text" id="searchBar" placeholder="Pesquisar por IP, Equipamento...">
+        <table id="ipTable">
+            <thead>
+                <tr>
+                    <th>IP</th>
+                    <th>Equipamento</th>
+                    <th>Modelo</th>
+                    <th>Localização</th>
+                </tr>
+            </thead>
+            <tbody>
+                </tbody>
+        </table>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
