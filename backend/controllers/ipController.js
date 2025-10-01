@@ -11,12 +11,12 @@ exports.getAllIps = (req, res) => {
 };
 
 exports.createIp = (req, res) => {
-    const { ip, equipamento, modelo, localizacao } = req.body;
-    if (!ip || !equipamento || !modelo || !localizacao) {
+    const { ip, equipamento, modelo, localizacao, setor } = req.body;
+    if (!ip || !equipamento || !modelo || !localizacao || !setor) {
         return res.status(400).json({ error: 'Todos os campos são obrigatórios.' });
     }
-    const sql = 'INSERT INTO ips (ip, equipamento, modelo, localizacao) VALUES (?, ?, ?, ?)';
-    db.query(sql, [ip, equipamento, modelo, localizacao], (err, result) => {
+    const sql = 'INSERT INTO ips (ip, equipamento, modelo, localizacao, setor) VALUES (?, ?, ?, ?, ?)';
+    db.query(sql, [ip, equipamento, modelo, localizacao, setor], (err, result) => {
         if (err) {
             return res.status(500).json({ error: err.message });
         }

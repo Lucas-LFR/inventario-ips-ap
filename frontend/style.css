@@ -4,6 +4,9 @@ body {
     background-color: #f4f4f4;
 }
 
+#cadastroDeEquipamento{
+    text-align: center;
+}
 .tabs {
     display: flex;
     margin-bottom: 20px;
@@ -26,7 +29,7 @@ body {
     display: none;
     border: 1px solid #ccc;
     padding: 20px;
-    background-color: #fff;
+    background-color: #dddcdc;
 }
 
 .tab-content.active {
@@ -48,7 +51,7 @@ body {
 }
 
 #ipTable th, #ipTable td {
-    border: 1px solid #ddd;
+    border: 1px solid #a8a8a8;
     padding: 8px;
     text-align: left;
 }

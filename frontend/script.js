@@ -42,6 +42,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 <td>${ip.equipamento}</td>
                 <td>${ip.modelo}</td>
                 <td>${ip.localizacao}</td>
+                <td>${ip.setor}</td>
             `;
             ipTableBody.appendChild(row);
         });
@@ -83,7 +84,8 @@ document.addEventListener('DOMContentLoaded', () => {
             ip.ip.toLowerCase().includes(searchTerm) ||
             ip.equipamento.toLowerCase().includes(searchTerm) ||
             ip.modelo.toLowerCase().includes(searchTerm) ||
-            ip.localizacao.toLowerCase().includes(searchTerm)
+            ip.localizacao.toLowerCase().includes(searchTerm)||
+            ip.setor.toLowerCase().includes(searchTerm)
         );
         renderTable(filteredIps);
     });
